@@ -1,5 +1,12 @@
 # cse_elements
 
+## Voraussetzung
+
+KLXM YFORM Contentbuilder erforderlich.
+
+Kontaktieren Sie die KLXM Crossmedia, sollten Sie Interesse an dieser Loesung haben:
+https://klxm.de
+
 Projekt-AddOn fuer eigene YForm Content Builder Elemente.
 
 ## Ziel
