@@ -1,0 +1,17 @@
+cse_starter_headline_label = CSE Ueberschrift
+cse_starter_headline_description = Semantische Rich-Headline mit einem kombinierten Eingabefeld.
+cse_starter_headline_group_content_label = Inhalt
+cse_starter_headline_group_layout_label = Layout
+cse_starter_headline_group_wrapper_label = Wrapper
+cse_starter_headline_group_section_label = Sektion
+cse_starter_headline_field_headline_label = Ueberschrift
+cse_starter_headline_field_headline_notice = Eyebrow, Highlight, Subline und Tag werden zusammen gepflegt.
+cse_starter_headline_field_container_width_label = Container-Breite
+cse_starter_headline_field_section_padding_label = Section-Breite
+cse_starter_headline_field_section_padding_choice_default = Standard
+cse_starter_headline_field_section_padding_choice_xsmall = Sehr kompakt
+cse_starter_headline_field_section_padding_choice_small = Kompakt
+cse_starter_headline_field_section_padding_choice_normal = Normal
+cse_starter_headline_field_section_padding_choice_large = Gross
+cse_starter_headline_field_section_padding_choice_xlarge = Sehr gross
+cse_starter_headline_field_section_padding_notice = Steuert die vertikale Section-Groesse (ohne Farben/Hintergrundbild).
